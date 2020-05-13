@@ -2,7 +2,7 @@
 `csv`
 
 ## Description
-Writes a CSV file using the options bellow. Note: `headers` and `fields` use the [dotty notation](https://github.com/coolacid/misp_feedgen/wiki/Dotty-Notation).
+Writes a CSV file using the options bellow. 
 
 ## Options
 `filename`
@@ -12,9 +12,9 @@ The path and filename for the file, global path is pre-pended
 A list of headers in the order to be output which are placed on line 1
 
 `fields`
-A list of fields that should be exported, this uses dotted notation, please see wiki page
+A list of fields that should be exported, this uses the [dotty notation](https://github.com/coolacid/misp_feedgen/wiki/Dotty-Notation).
 
 `Unrole`
-A list of fields that should be unrolled into their own lines. 
+A list of fields that should be unrolled into their own lines. Must match the `fields` exactly.
 
 By default, fields are returned as a comma separated field. This will unroll a list'ed field so that each entry becomes their own line. 
