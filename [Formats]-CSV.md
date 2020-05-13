@@ -2,7 +2,7 @@
 `csv`
 
 ## Description
-Writes a CSV file using the options bellow
+Writes a CSV file using the options bellow. Note: `headers` and `fields` use the [dotty notation](https://github.com/coolacid/misp_feedgen/wiki/Dotty-Notation).
 
 ## Options
 `filename`
