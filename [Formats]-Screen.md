@@ -2,7 +2,7 @@
 `screen`
 
 ## Description
-This is more of an example output. Outputs events to the screen
+This is more of an example output. Outputs events to the screen. Note: `headers` and `fields` use the [dotty notation](https://github.com/coolacid/misp_feedgen/wiki/Dotty-Notation).
 
 ## Options
 `headers`
